@@ -1,2 +1,2 @@
-*.slill linguist-language=Markdown
+*.slill linguist-language=Makefile
 *.skill linguist-detectable=true
